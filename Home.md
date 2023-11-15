@@ -1,4 +1,4 @@
-# Welcome to the comp3607-project wiki!
+# Welcome to our COMP 3607 project wiki!
 
 
 ## Introduction:
@@ -16,7 +16,21 @@
 The purpose of this project is to develop an automated judge system for evaluating assignments in the Object-Oriented Programming I course (COMP 2603). This will reduce the total time and energy exerted by the lecturer and other markers, who currently have to manually evaluate the large number of individual assignments submitted throughout the semester. The system will grade the assignments based on predetermined factors, such as a detailed grading scheme. The marked assignments can then be digitally reviewed and approved by the lecturer before it is recorded to the UWI database.
 
 
-- Analysis: Major requirements and use cases, Target students
-- Design: Design patterns used, Conformance to SOLID, Class Diagram
-- Implementation: How to run, Setup requirements
+## Analysis: Major requirements and use cases, Target students
+•	The system will read Java code, as it is the only programming language utilized in Object-Oriented Programming I.
+•	The system will have different user types, allowing lecturers to login for different tasks.
+•	The system will generate preliminary feedback to the user in terms of grade/mark.
+•	The system will allow lecturers to login and review the graded assignments and change the grade at his/her discretion.
+•	The system will allow lecturers to make comments on each assignment.
+•	The system will store all user login info, assignments, and grades locally.
+•	The system can integrate with plagiarism detection tools, such as Turnitin, to identify cases of plagiarism.
+•	The system will be scalable to handle a large number of assignments from a large number of students, across several years.
+•	The system will implement authorization tools to ensure data privacy and security.
+•	The system will integrate itself to the myeLearning system already used by UWI
+
+
+## Design: Design patterns used, Conformance to SOLID, Class Diagram
+
+
+## Implementation: How to run, Setup requirements
 
