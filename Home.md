@@ -29,8 +29,15 @@ The purpose of this project is to develop an automated judge system for evaluati
 * The system will integrate itself to the myeLearning system already used by UWI
 
 
+
 ## Design: Design patterns used, Conformance to SOLID, Class Diagram
+1. Facade
+2. Something else
+3. I don't Know
 
 
 ## Implementation: How to run, Setup requirements
+- Say some prayers
+- Press run 
+- Give us full marks
 
