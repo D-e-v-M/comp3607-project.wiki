@@ -32,8 +32,8 @@ The purpose of this project is to develop an automated judge system for evaluati
 
 ## Design: Design patterns used, Conformance to SOLID, Class Diagram
 1. Facade
-2. Something else
-3. I don't Know
+2. Builder Design Pattern: The Builder pattern is used to construct a complex object step by step. In this case for generating a PDF report with test results. The PDFGenerator class constructs a PDF document step by step, adding a title, test results, feedback and an overall score. This provides flexibility in creating different types of reports.
+3. Strategy
 
 
 ## Implementation: How to run, Setup requirements
