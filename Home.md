@@ -1,6 +1,8 @@
 # Welcome to the comp3607-project wiki!
 
 
-## Introduction:
-something something soemthing idk, finish this
+- Introduction: Team Members, Project scope and purpose
+- Analysis: Major requirements and use cases, Target students
+- Design: Design patterns used, Conformance to SOLID, Class Diagram
+- Implementation: How to run, Setup requirements
 
