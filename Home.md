@@ -1,15 +1,15 @@
-# Welcome to our COMP 3607 project wiki!
+**# Welcome to our COMP 3607 project wiki !!!**
 
 
 ## Introduction:
  
 ### - Team Members:
-1. Avkash Gosine
-2. Devesh Motie
-3. Katia Maharaj-Phagoo
-4. Namrata Jaganath
-5. Richard Rattansingh 
-6. Sanjeev Praboocharan
+1. Avkash Gosine - 816027622
+2. Devesh Motie - 816029692
+3. Katia Maharaj-Phagoo - 816029857
+4. Namrata Jaganath - 816030364
+5. Richard Rattansingh - 816033508
+6. Sanjeev Praboocharan - 816031060
 
 
 ### - Project scope and purpose:
