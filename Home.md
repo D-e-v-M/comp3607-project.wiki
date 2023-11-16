@@ -1,4 +1,4 @@
-**# Welcome to our COMP 3607 project wiki !!!**
+# Welcome to our COMP 3607 project wiki !!!
 
 
 ## Introduction:
