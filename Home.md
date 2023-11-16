@@ -33,8 +33,24 @@ The purpose of this project is to develop an automated judge system for evaluati
 ## Design: Design patterns used, Conformance to SOLID, Class Diagram
 1. Facade Design Pattern: The ProjectManager class serves as a facade, providing a simplified and unified interface to the complex process of evaluating student submissions. It encapsulates the logic for extracting secondary zip files and processing student submissions.
 2. Builder Design Pattern: The Builder pattern is used to construct a complex object step by step. In this case for generating a PDF report with test results. The PDFGenerator class constructs a PDF document step by step, adding a title, test results, feedback and an overall score. This provides flexibility in creating different types of reports.
-3. Strategy Design Pattern: The use of a common interface (TestInterface) and the implementation of getMarks() in different test cases resembles the Strategy Pattern. Each test case acts as a strategy, implementing its specific behavior (getMarks() method) while adhering to the common interface.
-4. Composite Pattern: The TestSuite is composed of different types of tests (PassengerTest, FlightTest, LuggageSlipTest, LuggageManifestTest). The Composite Pattern allows individual objects and compositions of objects to be treated uniformly. The TestSuite treats each test as a component and invoke their methods uniformly.
+3. Strategy Design Pattern: 
+      Description: The use of a common interface (TestInterface) and the implementation of getMarks() in different test cases resembles the Strategy Pattern. Each test case acts as a strategy, implementing its specific behavior (getMarks() method) while adhering to the common interface.
+      SOLID Principles Conformance:
+Open/Closed Principle (OCP): The use of the TestInterface with the method getMarks() implies a strategy pattern where multiple implementations (PassengerTest, FlightTest, LuggageSlipTest, LuggageManifestTest) can provide different behaviors for calculating marks. This adheres to the OCP principle by allowing new test implementations to be added without modifying existing code.
+Interface Segregation Principle (ISP): TestInterface contains only one method getMarks(), it aligns with the ISP by keeping interfaces segregated and focused on specific behaviors. This prevents implementing unnecessary methods in classes that don’t need them.
+Dependency Inversion Principle (DIP): The MarksAwarded class depending on TestInterface instead of concrete implementations adheres to DIP, allowing high-level modules (MarksAwarded) to depend on abstractions (TestInterface), rather than concrete classes.
+      Benefits:
+Flexibility: Enables swapping algorithms (test implementations) at runtime.
+Code Reusability: Encapsulates test behavior, making it reusable across different contexts.
+
+4. Composite Pattern: 
+      Description: The TestSuite is composed of different types of tests (PassengerTest, FlightTest, LuggageSlipTest, LuggageManifestTest). The Composite Pattern allows individual objects and compositions of objects to be treated uniformly. The TestSuite treats each test as a component and invoke their methods uniformly.
+      SOLID Principles Conformance:
+Single Responsibility Principle (SRP): Each test class (PassengerTest, FlightTest, LuggageSlipTest, LuggageManifestTest) has a specific responsibility related to testing a particular entity or functionality (passenger, flight, luggage slip, luggage manifest). This adheres to the SRP as each class has a single reason to change.
+Open/Closed Principle (OCP): New test classes implementing the TestInterface can be added without modifying existing code, adhering to OCP.
+      Benefits:
+Unified Interface: Allows treating individual tests and collections of tests uniformly.
+Scalability: Easily add new test classes without affecting the existing structure.
 
 
 ## Implementation: How to run, Setup requirements
