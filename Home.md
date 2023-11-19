@@ -60,8 +60,10 @@ Benefits:
 * Scalability: Adding new types of tests or combining existing tests into larger test structures can be achieved without changing the client code (TestSuite).
 
 
-## Implementation: How to run, Setup requirements
+## Implementation: How to run, Setup requirements:
+- Add submission zip to data folder
 - Say some prayers
-- Press run [twice :( ]
+- Press run
+- After completion, re add dummy files to src/main
 - Give us full marks
 
