@@ -62,6 +62,6 @@ Benefits:
 
 ## Implementation: How to run, Setup requirements
 - Say some prayers
-- Press run 
+- Press run [twice :( ]
 - Give us full marks
 
