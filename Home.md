@@ -31,7 +31,14 @@ The purpose of this project is to develop an automated judge system for evaluati
 
 
 ## Design: Design patterns used, Conformance to SOLID, Class Diagram
-1. Facade Design Pattern: The ProjectManager class serves as a facade, providing a simplified and unified interface to the complex process of evaluating student submissions. It encapsulates the logic for extracting secondary zip files and processing student submissions.
+**1. Facade Design Pattern:** 
+
+Description: The ProjectManager class serves as a facade, providing a simplified and unified interface to the complex process of evaluating student submissions. ProjectManager encapsulates the logic of processing student submissions by utilizing Extractor to handle extraction of secondary zip files and SubmissionProcessor to process the submissions.
+
+Benefits:
+Simplified Interface: Facade provide a simplified interface to a set of interfaces or complex systems. In this case, ProjectManager simplifies the process of handling student submissions by providing a single method processStudentSubmissions.
+Decoupling: The facade decouples the client code from the intricate subsystems, allowing for changes in the subsystems without affecting the clients. However, improvements could be made to better adhere to this principle.
+
 2. Builder Design Pattern: The Builder pattern is used to construct a complex object step by step. In this case for generating a PDF report with test results. The PDFGenerator class constructs a PDF document step by step, adding a title, test results, feedback and an overall score. This provides flexibility in creating different types of reports.
 
 **3. Strategy Design Pattern:**
