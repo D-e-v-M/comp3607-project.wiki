@@ -45,7 +45,20 @@ Benefits:
 * Simplified Interface: Facade provides a simplified interface, hiding the complexities of the subsystems (Extractor and SubmissionProcessor in this case) and providing a single entry point (processStudentSubmissions method) for clients to interact with.
 * Abstraction: It hides the complexities of the underlying systems (Extractor and SubmissionProcessor) and presents a higher-level interface, making it easier to use.
 
-**2. Builder Design Pattern:** The Builder pattern is used to construct a complex object step by step. In this case for generating a PDF report with test results. The PDFGenerator class constructs a PDF document step by step, adding a title, test results, feedback and an overall score. This provides flexibility in creating different types of reports.
+**2. Builder Design Pattern:** 
+
+Description: The Builder pattern is used to construct a complex object step by step. In this case for generating a PDF report with test results. The PDFGenerator class constructs a PDF document step by step, adding a title, test results, feedback and an overall score. PDFGenerator is the concrete builder implementing the DocumentBuilder interface which servers as the builder.
+
+SOLID Principles Conformance:
+* Single Responsibility Principle (SRP): The PDFGenerator class has a single responsibility, i.e., constructing PDF documents based on test cases. It handles the creation of the document structure, adding test cases, formatting, and generating the PDF, adhering to the SRP.
+* Open/Closed Principle (OCP): The class design is somewhat open for extension due to its separation of concerns. New functionalities or changes in the PDF generation process can be accommodated by extending this class or implementing new interfaces without modifying the existing code.
+* Interface Segregation Principle (ISP): The provided class focuses on constructing PDF documents and doesn’t particularly hint at any interface that is unnecessarily fat or overloaded, adhering to ISP principles.
+
+Benefits:
+* Encapsulation: It encapsulates the construction process within the PDFGenerator class, abstracting the complexity of creating a PDF report from the client. Clients can simply invoke the necessary methods to build a PDF report without needing to understand the internal construction steps.
+
+* Flexibility and Reusability: The pattern offers flexibility in generating various types of reports by allowing different configurations. For instance, it can be extended to include additional information or modify the layout of the PDF without modifying the client code.
+
 
 **3. Strategy Design Pattern:**
 
