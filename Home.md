@@ -61,9 +61,9 @@ Benefits:
 
 
 ## Implementation: How to run, Setup requirements:
-- Add submission zip to data folder
-- Say some prayers
-- Press run
-- After completion, re add dummy files to src/main
-- Give us full marks
+- Place all student zipped submissions into a Submissions.zip folder.
+- Add Submissions.zip to the data folder.
+- Debug and run the program using the Main.java file.
+- Upon completion, re add dummy files to src/main.
+- PDF results of each student's assignment is found in the data folder.
 
