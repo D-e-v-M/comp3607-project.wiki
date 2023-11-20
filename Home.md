@@ -39,10 +39,10 @@ SOLID Principles Conformance:
 * Single Responsibility Principle (SRP): The ProjectManager class focuses on managing and coordinating the actions of the Extractor and SubmissionProcessor classes, aligning with SRP.
 * Open/Closed Principle (OCP): The code doesn’t explicitly showcase extension without modification but seems open for extension by incorporating additional functionalities or classes without altering the ProjectManager itself.
 * Interface Segregation Principle (ISP): The ProjectManager class appears to provide a specific and relevant interface, catering to the submission processing needs without exposing unnecessary methods or functionalities.
-* Dependency Inversion Principle (DIP): The ProjectManager class depends on abstractions (interfaces or contracts) provided by Extractor and SubmissionProcessor, conforming to DIP by relying on high-level policies rather than specific implementations.
+* Dependency Inversion Principle (DIP): The ProjectManager class depends on abstractions (interfaces) provided by Extractor and SubmissionProcessor, conforming to DIP by relying on high-level policies rather than specific implementations.
 
 Benefits:
-* Simplified Interface: The ProjectManager class provides a simple and unified interface to handle the complex process of evaluating student submissions by encapsulating the logic behind the Extractor and SubmissionProcessor classes.
+* Simplified Interface: Facade provides a simplified interface, hiding the complexities of the subsystems (Extractor and SubmissionProcessor in this case) and providing a single entry point (processStudentSubmissions method) for clients to interact with.
 * Abstraction: It hides the complexities of the underlying systems (Extractor and SubmissionProcessor) and presents a higher-level interface, making it easier to use.
 
 **2. Builder Design Pattern:** The Builder pattern is used to construct a complex object step by step. In this case for generating a PDF report with test results. The PDFGenerator class constructs a PDF document step by step, adding a title, test results, feedback and an overall score. This provides flexibility in creating different types of reports.
