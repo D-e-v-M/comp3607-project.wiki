@@ -59,6 +59,10 @@ Benefits:
 * Unified Interface: Allows treating individual tests and collections of tests uniformly.
 * Scalability: Adding new types of tests or combining existing tests into larger test structures can be achieved without changing the client code (TestSuite).
 
+### - Class Diagram:
+[Class Diagram - Lucidchart link](https://lucid.app/lucidchart/bfcdd5fc-006b-4be8-9467-0c0665a21907/edit?invitationId=inv_bd19da73-e2c3-4cdb-8dca-e6c55378c2c2&page=HWEp-vi-RSFO#)
+![UML class (4)](https://github.com/D-e-v-M/comp3607-project/assets/121559078/f01f9f66-7e2d-4c76-9b56-0258f1c9cd44)
+
 
 ## Implementation: How to run, Setup requirements:
 - Place all student zipped submissions into a Submissions.zip folder.
@@ -66,4 +70,3 @@ Benefits:
 - Debug and run the program using the Main.java file.
 - Upon completion, re add dummy files to src/main.
 - PDF results of each student's assignment is found in the data folder.
-
